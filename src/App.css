@@ -1084,10 +1084,113 @@ h1, h2, h3, h4, h5, h6, .nav-brand {
   margin-top: 0.5rem;
 }
 
+/* --- 15. CERTIFICATES SECTION --- */
 
-/* =========================================
-   REFINED ARCHITECTURAL FOOTER
-   ========================================= */
+.certificates-section { 
+  padding: 4rem 2rem 6rem 2rem; 
+}
+
+.certificates-container { 
+  max-width: 1100px; 
+  margin: 0 auto; 
+  display: flex; 
+  flex-direction: column; 
+  gap: 3rem; 
+}
+
+.cert-card { 
+  display: flex; 
+  align-items: center; 
+  padding: 0; 
+  overflow: hidden; 
+  transition: transform 0.4s ease, box-shadow 0.4s ease; 
+  border: 1px solid rgba(255, 255, 255, 0.5); 
+}
+
+.cert-card:hover { 
+  transform: translateY(-5px); 
+  box-shadow: 0 15px 45px rgba(138, 58, 84, 0.15); 
+}
+
+/* Emulates the exact visual sizing of the Project emojis */
+.cert-visual { 
+  flex: 0.8; 
+  background: rgba(138, 58, 84, 0.05); 
+  height: 100%; 
+  min-height: 250px; 
+  display: flex; 
+  align-items: center; 
+  justify-content: center; 
+  border-right: 1px solid rgba(138, 58, 84, 0.1); 
+}
+
+.cert-emoji { 
+  font-size: 4.5rem; 
+  filter: drop-shadow(0 10px 15px rgba(0,0,0,0.1)); 
+}
+
+.cert-info { 
+  flex: 2; 
+  padding: 3rem; 
+}
+
+.cert-cat { 
+  font-size: 0.8rem; 
+  font-weight: 700; 
+  color: var(--secondary-color); 
+  text-transform: uppercase; 
+  letter-spacing: 1.5px; 
+  margin-bottom: 0.5rem; 
+  display: block; 
+}
+
+.cert-name { 
+  font-size: 1.6rem; 
+  color: var(--text-dark); 
+  margin-bottom: 0.8rem; 
+  line-height: 1.3;
+}
+
+.cert-text { 
+  color: var(--text-light); 
+  font-size: 1rem; 
+  line-height: 1.6; 
+  margin-bottom: 1.5rem; 
+}
+
+.cert-tech-stack { 
+  display: flex; 
+  flex-wrap: wrap; 
+  gap: 0.6rem; 
+}
+
+/* Alternates every even card to the right side automatically */
+.cert-card:nth-child(even) { 
+  flex-direction: row-reverse; 
+}
+
+.cert-card:nth-child(even) .cert-visual { 
+  border-right: none; 
+  border-left: 1px solid rgba(138, 58, 84, 0.1); 
+}
+
+/* Responsive constraints for Mobile */
+@media (max-width: 768px) {
+  .cert-card, .cert-card:nth-child(even) { 
+    flex-direction: column; 
+  }
+  .cert-visual { 
+    width: 100%; 
+    min-height: 180px; 
+    border-right: none; 
+    border-bottom: 1px solid rgba(138, 58, 84, 0.1); 
+  }
+  .cert-info { 
+    padding: 2rem; 
+  }
+}
+/* --- 16. FOOTER SECTION --- */
+
 .footer-container {
   background-color: #ffffff; /* Or match your site's main bg */
   padding: 5rem 2rem 2rem 2rem;

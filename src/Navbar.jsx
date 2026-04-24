@@ -36,6 +36,10 @@ const Navbar = () => {
         <li><Link to="/projects" onClick={closeMenu}>Projects</Link></li>
         <li><Link to="/achievements" onClick={closeMenu}>Achievements</Link></li>
         <li><Link to="/competitions" onClick={closeMenu}>Competitions</Link></li>
+        
+        {/* NEW CERTIFICATES LINK ADDED HERE */}
+        <li><Link to="/certificates" onClick={closeMenu}>Certificates</Link></li>
+        
         <li><Link to="/leadership" onClick={closeMenu}>Leadership</Link></li>
         <li><Link to="/interests" onClick={closeMenu}>Interests</Link></li>
         <li><Link to="/resume" onClick={closeMenu}>Resume</Link></li>

@@ -10,17 +10,17 @@ import Skills from './Skills';
 import Projects from './Projects';  
 import Achievements from './Achievements';
 import Competitions from './Competitions';
+import Certificates from './Certificates';
 import Leadership from './Leadership';
 import Interests from './Interests'; 
 import Resume from './Resume'; 
 import Contact from './Contact';
-import Footer from './Footer'; // <-- Imported your new Footer here!
+import Footer from './Footer';
 
 function App() {
   return (
     <Router>
       <div className="App">
-        {/* Navbar stays outside Routes so it appears at the top of every page */}
         <Navbar />
         
         <main>
@@ -32,6 +32,7 @@ function App() {
             <Route path="/projects" element={<Projects />} />
             <Route path="/achievements" element={<Achievements />} />
             <Route path="/competitions" element={<Competitions />} />
+            <Route path="/certificates" element={<Certificates />} />
             <Route path="/leadership" element={<Leadership />} />
             <Route path="/interests" element={<Interests />} />
             <Route path="/resume" element={<Resume />} />
@@ -39,7 +40,6 @@ function App() {
           </Routes>
         </main>
 
-        {/* Footer stays outside Routes so it appears at the bottom of every page */}
         <Footer />
       </div>
     </Router>
